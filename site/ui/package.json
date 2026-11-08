@@ -1,0 +1,17 @@
+{
+  "name": "handoff-site-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsx render.tsx && tailwindcss -i page.css -o ../assets/style.css --minify"
+  },
+  "devDependencies": {
+    "@remixicon/react": "^4.9.0",
+    "@tailwindcss/cli": "^4.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwind-merge": "^3.6.0",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.20.0"
+  }
+}

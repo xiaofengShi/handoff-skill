@@ -15,6 +15,8 @@
 
 产品文案与安装命令统一维护在 `site/content.json`。修改后运行 `python3 scripts/build.py`，同步生成中英 README 与主页；不要直接编辑生成文件。网站模板和静态资源位于 `site/`，生成目录是 `docs/`。
 
+网站使用 BoardUI 免费版的 Button、ButtonGroup、字体层级和语义色。组件位于 `site/ui/`，上游为 [BoardUI](https://github.com/BoardUI/boardui)，许可见 `site/assets/licenses/BoardUI-MIT.txt`。在该目录运行 `npm ci && npm run build` 可从 TSX 和 `page.css` 生成控件模板与 CSS，再运行 Python 构建。普通文案修改只需 Python；浏览器直接使用静态 HTML，无需 React 运行时。
+
 HTML 交接示例由 `examples/project-handoff.md` 和 Skill 包内的离线模板生成。修改源后，使用 Python 3.10+ 安装 `requirements-examples.txt`，运行 `python3 scripts/render_example.py`，再运行主页构建。该渲染器仅用于受信任的仓库示例，保留已审阅的内联 SVG；审阅新增的原始 HTML，不要把它用于不可信上传内容的清洗。普通 Skill 使用、安装和主页构建不需要此额外依赖。
 
 运行 `python3 -m unittest discover -s tests -v`，检查安装器对既有文件/目录/符号链接的保护、指定目录优先级、安装包引用与许可、构建可重复性、双语内容完整性、JSON-LD 转义、页面本地链接和 HTML 示例的资源依赖。测试使用临时目录，不修改真实安装或源文案。

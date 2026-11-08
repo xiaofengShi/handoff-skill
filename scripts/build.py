@@ -9,6 +9,27 @@ from string import Template
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def preview_rows(sample):
+    rows = []
+    for paragraph in sample.split("\n\n"):
+        title, detail = paragraph.split("\n", 1)
+        rows.append(f"<div><dt>{html.escape(title)}</dt><dd>{html.escape(detail)}</dd></div>")
+    return "<dl>" + "".join(rows) + "</dl>"
+
+
+def prompt_cards(content, copy_button):
+    cards = []
+    for mode in ("local", "share", "project"):
+        target = f"prompt-{mode}"
+        label = content["scope_project" if mode == "project" else "mode_" + mode]
+        button = copy_button.substitute(target=target, copy=html.escape(content["copy"]))
+        cards.append(
+            f'<article class="prompt-box"><div class="prompt-top"><h3>{html.escape(label)}</h3>'
+            f'{button}</div><pre id="{target}">{html.escape(content["prompt_" + mode])}</pre></article>'
+        )
+    return "".join(cards)
+
+
 def build():
     data = json.loads((ROOT / "site/content.json").read_text(encoding="utf-8"))
     common = data["common"]
@@ -22,6 +43,8 @@ def build():
                 raise ValueError(f"{locale}: {left} and {right} must have matching lengths")
     site_template = Template((ROOT / "site/index.html").read_text(encoding="utf-8"))
     readme_template = Template((ROOT / "site/readme.md.tmpl").read_text(encoding="utf-8"))
+    controls = json.loads((ROOT / "site/ui/controls.json").read_text(encoding="utf-8"))
+    copy_button = Template(controls["copy_button"])
     output = ROOT / "docs"
     output.mkdir(exist_ok=True)
     shutil.copytree(ROOT / "site/assets", output / "assets", dirs_exist_ok=True)
@@ -30,11 +53,23 @@ def build():
         markdown = readme_template.substitute(values)
         (ROOT / ("README.md" if locale == "en" else "README.zh-CN.md")).write_text(markdown, encoding="utf-8")
         escaped = {key: html.escape(value, quote=True) for key, value in values.items() if isinstance(value, str)}
-        escaped["headline_html"] = "<br>".join(html.escape(line) for line in content["headline"].splitlines())
-        escaped["features"] = "".join(f"<article><h3>{html.escape(title)}</h3><p>{html.escape(text)}</p></article>" for title, text in zip(content["feature_titles"], content["feature_texts"]))
-        escaped["prompts"] = "".join(f'<article class="prompt-box"><div class="prompt-top"><span>{html.escape(content["scope_project" if mode == "project" else "mode_" + mode])}</span><button type="button" data-copy="prompt-{mode}">{html.escape(content["copy"])}</button></div><pre id="prompt-{mode}">{html.escape(content["prompt_" + mode])}</pre></article>' for mode in ("local", "share", "project"))
+        prefix = "../" if locale == "zh" else ""
+        escaped.update(page_url=common["home"] + ("zh/" if locale == "zh" else ""), assets=prefix + "assets/",
+                       example_path=prefix + "examples/", local_home="./", other_lang_code="en" if locale == "zh" else "zh-CN")
+        for key, markup in controls.items():
+            if key != "copy_button":
+                escaped[key] = Template(markup).substitute(escaped)
+        escaped["install_copy"] = copy_button.substitute(target="install-command", copy=escaped["copy"])
+        escaped["headline_html"] = "".join(f"<span>{html.escape(line)}</span>" for line in content["headline"].splitlines())
+        escaped["session_rows"] = preview_rows(content["sample_local"])
+        escaped["project_rows"] = preview_rows(content["sample_project"])
+        features = []
+        for i, (title, detail) in enumerate(zip(content["feature_titles"], content["feature_texts"])):
+            icon = controls.get(f"feature_icon_{i}", "")
+            features.append(f"<article>{icon}<h3>{html.escape(title)}</h3><p>{html.escape(detail)}</p></article>")
+        escaped["features"] = "".join(features)
+        escaped["prompts"] = prompt_cards(content, copy_button)
         escaped["faq"] = "".join(f"<details><summary>{html.escape(question)}</summary><p>{html.escape(answer)}</p></details>" for question, answer in zip(content["faq_q"], content["faq_a"]))
-        escaped.update(page_url=common["home"] + ("zh/" if locale == "zh" else ""), assets="../assets/" if locale == "zh" else "assets/", local_home="./", other_lang_code="en" if locale == "zh" else "zh-CN")
         escaped["schema"] = json.dumps({"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": common["name"], "description": content["description"], "codeRepository": common["repo"], "url": escaped["page_url"], "license": common["repo"] + "/blob/main/LICENSE", "version": common["version"], "inLanguage": content["lang"]}, ensure_ascii=False).replace("<", "\\u003c")
         page = output / ("zh/index.html" if locale == "zh" else "index.html")
         page.parent.mkdir(parents=True, exist_ok=True)

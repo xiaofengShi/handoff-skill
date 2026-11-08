@@ -28,6 +28,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 -m pip install -r requirements-examples.txt
+      - run: npm ci && npm run build
+        working-directory: site/ui
       - run: python3 scripts/render_example.py
       - run: python3 scripts/build.py
       - run: python3 -m unittest discover -s tests

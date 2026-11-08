@@ -1,0 +1,148 @@
+@import "./styles/globals.css" source(none);
+@source "./components";
+@source "./render.tsx";
+
+@font-face {
+  font-family: Inter;
+  src: url("./inter-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --font-inter: "Inter", "PingFang SC", "Microsoft YaHei";
+}
+html { scroll-padding-top: 1.5rem; }
+body { @apply font-sans text-headline-regular text-text-primary; }
+.wrap { width: min(100% - 3rem, 72rem); margin-inline: auto; }
+a:focus-visible, summary:focus-visible { @apply outline-2 outline-offset-4 outline-border-focus-ring; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 5; }
+.skip:focus { top: 1rem; @apply rounded-md bg-background-primary-default p-2; }
+.mast { @apply border-b border-separator-border bg-background-primary-default; }
+.topbar, .topbar nav, .brand, .github-link, footer, footer div, .actions,
+.artifact-meta, .preview-header, .file-name, .command-bar, .release, .prompt-top {
+  display: flex; align-items: center;
+}
+.topbar { min-height: 4.25rem; justify-content: space-between; gap: 1rem; }
+.brand { @apply gap-2 text-title-2-semibold; }
+.topbar nav { @apply gap-6 text-body-medium; }
+.topbar nav a:hover, footer a:hover { @apply text-accent-700; }
+.github-link { @apply gap-1.5 border-l border-separator-border pl-5; }
+.github-link svg, .file-name svg, .resource-list svg { width: 1.125rem; height: 1.125rem; flex: none; }
+.hero {
+  @apply border-b border-separator-border;
+  background-color: var(--color-background-primary-default);
+  background-image: linear-gradient(to right, color-mix(in srgb, var(--color-separator-border) 40%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-separator-border) 40%, transparent) 1px, transparent 1px);
+  background-size: 3rem 3rem;
+}
+.hero-grid { display: grid; grid-template-columns: 1.07fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center; padding-block: clamp(3rem, 6vw, 6rem); }
+.hero-copy, .preview, .prompt-box, .command-card { min-width: 0; }
+.release { @apply w-fit gap-2 text-caption-1-medium text-text-secondary; }
+.release:hover { @apply text-text-primary; }
+.version { @apply rounded-md border border-border-button-default bg-background-primary-default px-2 py-1 font-mono text-text-primary; }
+h1 { @apply mt-5 text-display-1-semibold; text-wrap: balance; }
+h1 span { display: block; }
+h1 span:last-child { @apply text-accent-700; }
+.intro { @apply mt-5 text-title-3-regular text-text-secondary; max-width: 33rem; }
+.actions { @apply mt-7 flex-wrap gap-3; }
+.artifact-meta { @apply mt-5 gap-3 text-caption-1-medium text-text-secondary; }
+.artifact-meta i { @apply text-foreground-icon-quaternary; font-style: normal; }
+.preview { @apply overflow-hidden rounded-3xl border border-border-button-default bg-background-primary-default shadow-md; }
+.preview-header, .command-bar, .prompt-top { @apply justify-between gap-3 border-b border-separator-border bg-background-secondary-default; }
+.preview-header { @apply flex-wrap px-5 py-3; }
+.file-name { @apply gap-2 font-mono text-body-medium; }
+.file-name svg { @apply text-accent-700; }
+.preview-body { @apply px-6 pt-5 pb-2; }
+.preview h2 { @apply mb-3 text-title-2-semibold; }
+.sample dl > div { @apply grid gap-1 border-t border-separator-border py-2; grid-template-columns: minmax(5.5rem, 0.37fr) 1fr; }
+.sample dt { @apply pr-2 text-body-2-medium; }
+.sample dd { @apply text-body-regular text-text-secondary; }
+.preview-note { @apply border-t border-separator-border px-6 py-3 text-caption-1-regular text-text-secondary; }
+.fallback-label { @apply my-2 text-body-medium text-accent-700; }
+.mode-switch, [data-copy] { display: none; }
+.enhanced .mode-switch, .enhanced [data-copy] { display: inline-flex; }
+.enhanced .fallback-label, .sample.inactive { display: none; }
+.mode-switch button[aria-pressed=true] { @apply bg-accent-100 text-accent-900; }
+.features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); @apply border-b border-separator-border py-9; }
+.features article { @apply px-6; }
+.features article:first-child { padding-left: 0; }
+.features article + article { @apply border-l border-separator-border; }
+.features svg { @apply mb-3 size-5 text-accent-700; }
+.features h3, .prompt-top h3 { @apply text-headline-semibold; }
+.features p, .section-head p, .scope-note, .faq details p { @apply mt-2 text-headline-regular text-text-secondary; }
+.section { @apply border-b border-separator-border py-12; }
+.section h2 { @apply text-display-4-semibold; text-wrap: balance; }
+.section-head { max-width: 50rem; }
+.install, .delivery, .faq { display: grid; gap: 2.5rem; grid-template-columns: 0.8fr 1.25fr; align-items: start; }
+.command-card, .prompt-box { @apply overflow-hidden rounded-3xl border border-border-button-default bg-background-primary-default; }
+.command-bar, .prompt-top { @apply px-5 py-3; }
+.command-card pre, .prompt-box pre { @apply p-5 text-body-regular; white-space: pre-wrap; overflow-wrap: anywhere; }
+.command-card pre { @apply font-mono text-text-primary; }
+.command-card p { @apply border-t border-separator-border px-5 py-3 text-body-regular text-text-secondary; }
+.command-card p a { @apply text-accent-700 underline; }
+.prompts { @apply mt-6 grid gap-4; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.prompt-box pre { @apply font-sans; }
+.scope-table { @apply mt-6 w-full text-left text-headline-regular; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
+.scope-table td, .scope-table th { @apply border-b border-separator-border px-4 py-3 align-top; }
+.scope-table thead th { @apply bg-background-secondary-default text-body-medium; }
+.scope-table thead th:first-child { border-radius: 0.75rem 0 0 0; width: 16%; }
+.scope-table thead th:last-child { border-radius: 0 0.75rem 0 0; }
+.scope-table tbody th { @apply text-headline-semibold; }
+.scope-note { @apply text-body-regular; }
+.resource-list a { @apply flex items-center gap-3 border-b border-separator-border py-4 text-headline-medium; }
+.resource-list svg, .resource-list a:hover { @apply text-accent-700; }
+.resource-list b { @apply ml-auto text-text-secondary; }
+.faq details { @apply border-b border-separator-border; }
+.faq summary { @apply cursor-pointer py-4 text-headline-medium; }
+.faq details p { @apply mt-0 pb-4; }
+footer { @apply justify-between gap-4 py-7 text-body-medium; }
+footer div { @apply gap-4; }
+#copy-status:not(:empty) { @apply fixed bottom-4 left-1/2 z-10 max-w-full -translate-x-1/2 rounded-xl border border-border-button-default bg-background-primary-default px-4 py-2 text-body-medium shadow-md; }
+@media (min-width: 60.01rem) and (max-width: 68rem) {
+  h1 { @apply text-display-2-semibold; }
+}
+@media (max-width: 60rem) {
+  h1 { @apply text-display-3-semibold; }
+  .prompts { grid-template-columns: 1fr; }
+  .hero-grid { gap: 1.5rem; }
+}
+@media (max-width: 47rem) {
+  .wrap { width: min(100% - 2rem, 36rem); }
+  .topbar { min-height: 3.5rem; }
+  .brand { @apply text-headline-semibold; }
+  .brand img { width: 1.75rem; height: 1.75rem; }
+  .topbar nav { @apply gap-3; }
+  .section-link { display: none; }
+  .github-link { @apply pl-3; }
+  .hero-grid, .features, .install, .delivery, .faq { grid-template-columns: minmax(0, 1fr); }
+  .hero-grid { @apply gap-8 py-9; }
+  .intro { @apply text-headline-regular; }
+  .features { @apply gap-5 py-7; }
+  .features article { @apply grid gap-x-3 px-0; grid-template-columns: 1.5rem 1fr; }
+  .features article + article { border: 0; }
+  .features svg { margin: 0; grid-row: span 2; }
+  .features p { margin-top: 0.25rem; }
+  .section { @apply gap-4 py-8; }
+  .section h2 { @apply text-title-1-semibold; }
+  .preview-header, .preview-body, .preview-note { padding-inline: 1rem; }
+  .scope-table { @apply text-body-regular; }
+  .scope-table td, .scope-table th { padding: 0.5rem; overflow-wrap: anywhere; }
+  .scope-table thead th:first-child { width: 23%; }
+  .scope-table tbody th { @apply text-body-medium; }
+}
+@media (max-width: 24rem) {
+  h1 { @apply text-display-4-semibold; }
+}
+@media print {
+  .topbar nav, .actions, .artifact-meta, .mode-switch, .enhanced .mode-switch, [data-copy], .enhanced [data-copy], #copy-status { display: none; }
+  .hero { background-image: none; }
+  .wrap { width: 100%; }
+  .hero-grid, .install, .delivery, .faq { display: block; }
+  .hero-grid { padding-block: 1rem; }
+  .preview { margin-top: 1rem; box-shadow: none; }
+  .sample.inactive { display: block; }
+  .enhanced .fallback-label { display: block; }
+  .faq details::details-content { content-visibility: visible; }
+  .prompt-box, .command-card, .preview { break-inside: avoid; }
+}

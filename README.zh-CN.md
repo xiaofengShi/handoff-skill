@@ -108,7 +108,7 @@ python3 scripts/install.py
 
 ## 构建与检查
 
-主页和两份 README 由 site/content.json 生成，无需前端依赖或外部字体。Pull Request 会运行 Python 3.9 兼容性测试、Python 3.12 检查和生成文件一致性检查；仅 main 分支可部署 Pages。
+网站与 README 共用 site/content.json。Python 构建使用预渲染的 BoardUI 控件和本地样式表。修改界面时，先在 `site/ui/` 运行 `npm ci && npm run build`，再运行 Python 构建。
 
 ```sh
 python3 scripts/build.py
@@ -118,7 +118,7 @@ git diff --check
 
 重新生成独立 HTML 示例需要 Python 3.10+。先运行 `python3 -m pip install -r requirements-examples.txt`，再运行 `python3 scripts/render_example.py`，最后构建网站。Skill 使用、安装、网站构建和标准库测试不依赖这个可选渲染组件。
 
-本地预览运行 `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs`，打开 `http://127.0.0.1:8000/`。产品文案修改 `site/content.json`，展示模板与资源修改 `site/index.html` 或 `site/assets/`，然后重新构建。`examples/shared-handoff.md` 提供固定版本检出与构建示例。
+本地预览运行 `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs`，打开 `http://127.0.0.1:8000/`。产品文案修改 `site/content.json`，布局修改 `site/index.html`，样式修改 `site/ui/page.css`，浏览器交互修改 `site/assets/app.js`，然后重新构建。`examples/shared-handoff.md` 提供固定版本检出与构建示例。
 
 ## 贡献与许可
 

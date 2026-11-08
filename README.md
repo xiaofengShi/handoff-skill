@@ -108,7 +108,7 @@ The package follows the SKILL.md format and includes Codex metadata. Other agent
 
 ## Build and check
 
-The website and these READMEs are generated from site/content.json. No frontend dependency or external font is required. Pull requests run Python 3.9 compatibility tests, Python 3.12 checks, and generated-file consistency checks; only main can deploy Pages.
+The website and READMEs use site/content.json. The Python build uses pre-rendered BoardUI controls and a local stylesheet. To change the UI, run `npm ci && npm run build` in `site/ui/` before the Python build.
 
 ```sh
 python3 scripts/build.py
@@ -118,7 +118,7 @@ git diff --check
 
 To regenerate the standalone HTML example, use Python 3.10+ with `python3 -m pip install -r requirements-examples.txt`, then run `python3 scripts/render_example.py` before the site build. Skill use, installation, site building, and the standard-library tests do not require this optional rendering dependency.
 
-For local preview, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs` and open `http://127.0.0.1:8000/`. Edit product copy in `site/content.json`, presentation in `site/index.html` or `site/assets/`, then rebuild. `examples/shared-handoff.md` demonstrates a fixed-version checkout and build.
+For local preview, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs` and open `http://127.0.0.1:8000/`. Edit product copy in `site/content.json`, layout in `site/index.html`, styles in `site/ui/page.css`, and browser interactions in `site/assets/app.js`, then rebuild. `examples/shared-handoff.md` demonstrates a fixed-version checkout and build.
 
 ## Contributions and license
 

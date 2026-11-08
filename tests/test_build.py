@@ -51,7 +51,7 @@ class BuildTest(unittest.TestCase):
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
         for directory in ("site", "examples"):
-            shutil.copytree(ROOT / directory, self.root / directory)
+            shutil.copytree(ROOT / directory, self.root / directory, ignore=shutil.ignore_patterns("node_modules"))
         self.data = json.loads((self.root / "site/content.json").read_text(encoding="utf-8"))
 
     def run_build(self):

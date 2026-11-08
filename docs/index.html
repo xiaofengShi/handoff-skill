@@ -17,7 +17,6 @@
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#eef1fa" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="assets/style.css" />
     <script src="assets/app.js" defer></script>
@@ -26,186 +25,76 @@
     </script>
   </head>
   <body data-copied="Copied" data-copy-failed="Select and copy the text manually.">
-    <a class="skip" href="#main">Install the skill</a>
-    <header class="wrap nav">
-      <a class="brand" href="./" aria-label="Handoff Skill home"
-        ><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
-          <path
-            d="M3 11h16l-5-5m5 5-5 5M29 21H13l5-5m-5 5 5 5"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="3"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          /></svg
-        >Handoff Skill</a
-      >
-      <nav aria-label="Primary">
-        <a href="#install">Install the skill</a><a href="https://github.com/xiaofengShi/handoff-skill">GitHub</a
-        ><a class="language" href="zh/" lang="zh-CN"
-          >简体中文</a
-        >
-      </nav>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap topbar">
+        <a class="brand" href="./"><img src="assets/favicon.svg" alt="" width="32" height="32">Handoff Skill</a>
+        <nav aria-label="Main navigation">
+          <a class="section-link" href="#scopes">Handoff scopes</a>
+          <a class="section-link" href="#install">Install the skill</a>
+          <a href="zh/" hreflang="zh-CN" lang="zh-CN">简体中文</a>
+          <a class="github-link" href="https://github.com/xiaofengShi/handoff-skill"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon "><path d="M12.001 2C6.47598 2 2.00098 6.475 2.00098 12C2.00098 16.425 4.86348 20.1625 8.83848 21.4875C9.33848 21.575 9.52598 21.275 9.52598 21.0125C9.52598 20.775 9.51348 19.9875 9.51348 19.15C7.00098 19.6125 6.35098 18.5375 6.15098 17.975C6.03848 17.6875 5.55098 16.8 5.12598 16.5625C4.77598 16.375 4.27598 15.9125 5.11348 15.9C5.90098 15.8875 6.46348 16.625 6.65098 16.925C7.55098 18.4375 8.98848 18.0125 9.56348 17.75C9.65098 17.1 9.91348 16.6625 10.201 16.4125C7.97598 16.1625 5.65098 15.3 5.65098 11.475C5.65098 10.3875 6.03848 9.4875 6.67598 8.7875C6.57598 8.5375 6.22598 7.5125 6.77598 6.1375C6.77598 6.1375 7.61348 5.875 9.52598 7.1625C10.326 6.9375 11.176 6.825 12.026 6.825C12.876 6.825 13.726 6.9375 14.526 7.1625C16.4385 5.8625 17.276 6.1375 17.276 6.1375C17.826 7.5125 17.476 8.5375 17.376 8.7875C18.0135 9.4875 18.401 10.375 18.401 11.475C18.401 15.3125 16.0635 16.1625 13.8385 16.4125C14.201 16.725 14.5135 17.325 14.5135 18.2625C14.5135 19.6 14.501 20.675 14.501 21.0125C14.501 21.275 14.6885 21.5875 15.1885 21.4875C19.259 20.1133 21.9999 16.2963 22.001 12C22.001 6.475 17.526 2 12.001 2Z"></path></svg> GitHub</a>
+        </nav>
+      </div>
     </header>
     <main id="main">
-      <section class="wrap hero">
-        <div class="hero-copy">
-          <p class="small-note">Session and project handoffs. Standalone HTML by default. MIT licensed.</p>
-          <h1>Continue a task.<br>Hand over a project.</h1>
-          <p class="intro">Carry a task into a fresh conversation, or give a new maintainer the context to run and maintain an entire project. Both scopes support local continuation and GitHub sharing, in the language of your request.</p>
-          <div class="actions">
-            <a class="button primary" href="#install">Install the skill</a
-            ><a class="text-link" href="#handoff"
-              >See the handoff <span aria-hidden="true">↗</span></a
-            >
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <a class="release" href="https://github.com/xiaofengShi/handoff-skill/releases/tag/v0.3.0"><span class="version">v0.3.0</span>Download release <span aria-hidden="true">↗</span></a>
+            <h1><span>Resume a task.</span><span>Hand off a project.</span></h1>
+            <p class="intro">Give the next agent the decisions, evidence, and first action it needs. Resume in a fresh conversation or hand the whole project to a teammate.</p>
+            <div class="actions"><a class="inline-flex items-center justify-center gap-0.5 whitespace-nowrap overflow-hidden font-sans select-none cursor-pointer button-press-motion outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-border-focus-ring disabled:cursor-not-allowed aria-disabled:cursor-not-allowed h-9 rounded-2lg p-2 text-body-medium bg-button-primary text-text-white shadow-xs disabled:text-button-primary-disabled-foreground disabled:shadow-none aria-disabled:text-button-primary-disabled-foreground aria-disabled:shadow-none" href="#install"><span class="inline-flex items-center justify-center px-1 shrink-0">Install the skill</span><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon size-5 shrink-0 rtl:rotate-180"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"></path></svg></a> <a class="inline-flex items-center justify-center gap-0.5 whitespace-nowrap overflow-hidden font-sans select-none cursor-pointer button-press-motion outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-border-focus-ring disabled:cursor-not-allowed aria-disabled:cursor-not-allowed h-9 rounded-2lg p-2 text-body-medium bg-background-primary-default text-text-primary border border-border-button-default shadow-xs hover:bg-background-primary-hover hover:border-border-button-hover active:bg-background-primary-active active:border-border-button-active disabled:bg-background-primary-disabled disabled:border-border-button-default disabled:text-text-tertiary disabled:shadow-none aria-disabled:bg-background-primary-disabled aria-disabled:border-border-button-default aria-disabled:text-text-tertiary aria-disabled:shadow-none" href="examples/project-handoff.html"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon size-5 shrink-0"><path d="M13 21V23H11V21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3H9C10.1947 3 11.2671 3.52375 12 4.35418C12.7329 3.52375 13.8053 3 15 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H13ZM20 19V5H15C13.8954 5 13 5.89543 13 7V19H20ZM11 19V7C11 5.89543 10.1046 5 9 5H4V19H11Z"></path></svg><span class="inline-flex items-center justify-center px-1 shrink-0">Open example</span></a></div>
+            <p class="artifact-meta"><span>HTML</span><i aria-hidden="true">/</i><span>Markdown</span><i aria-hidden="true">/</i><span>MIT</span></p>
           </div>
-          <a class="release-link" href="https://github.com/xiaofengShi/handoff-skill/releases/tag/v0.3.0"
-            >Download release <span aria-hidden="true">↗</span></a
-          >
-        </div>
-        <div class="handoff-sheet" id="handoff">
-          <div class="sheet-top">
-            <span class="sheet-dot" aria-hidden="true"></span
-            ><span>Anatomy of a handoff</span
-            ><span class="sheet-file" aria-hidden="true">handoff.md</span>
-          </div>
-          <div class="mode-switch" role="group" aria-label="Anatomy of a handoff">
-            <button type="button" data-mode="session" aria-pressed="true">
-              Session</button
-            ><button type="button" data-mode="project" aria-pressed="false">
-              Project
-            </button>
-          </div>
-          <pre class="sample" id="sample-session">Goal
-Finish the CSV export feature.
-
-Verified state
-Export works; timezone regression still needs a test.
-
-Read first
-Project rules, export module, current diff.
-
-Next action
-Add the timezone regression test, then run the export tests.
-
-Boundary
-Implementation only. Deployment needs approval.</pre>
-          <pre class="sample" id="sample-project" hidden>Project
-A CSV export service, including API and background worker.
-
-Map &amp; dependencies
-Entry points, module roles, runtime, data, and services.
-
-Current capabilities
-Working paths, verified versions, gaps, and unfinished work.
-
-Operate &amp; maintain
-Build, tests, CI, logs, deployment and recovery references.
-
-Take over
-Access requirements, priority backlog, first maintenance action.</pre>
-          <p class="sheet-note">Illustrative example; repository and version are specified in a real handoff.</p>
+          <aside class="preview" id="handoff" aria-label="Handoff preview">
+            <div class="preview-header"><span class="file-name"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon "><path d="M20 22H4C3.44772 22 3 21.5523 3 21V3C3 2.44772 3.44772 2 4 2H20C20.5523 2 21 2.44772 21 3V21C21 21.5523 20.5523 22 20 22ZM19 20V4H5V20H19ZM8 7H16V9H8V7ZM8 11H16V13H8V11ZM8 15H13V17H8V15Z"></path></svg> handoff.md</span><div role="group" data-size="medium" class="inline-flex items-stretch isolate rounded-2lg border border-border-button-group bg-background-primary-default shadow-xs divide-x divide-border-button-default overflow-hidden mode-switch" aria-label="Handoff scopes"><button type="button" aria-pressed="true" class="inline-flex items-center justify-center gap-1 whitespace-nowrap bg-background-primary-default text-text-primary font-sans select-none cursor-pointer transition-[background-color,color] duration-150 ease outline-none focus-visible:relative focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-border-focus-ring hover:bg-background-primary-hover active:bg-background-primary-active disabled:cursor-not-allowed disabled:bg-background-primary-disabled disabled:text-text-tertiary h-[34px] px-3 text-body-medium" data-mode="session" aria-controls="sample-session"><span>Session</span></button><button type="button" aria-pressed="false" class="inline-flex items-center justify-center gap-1 whitespace-nowrap bg-background-primary-default text-text-primary font-sans select-none cursor-pointer transition-[background-color,color] duration-150 ease outline-none focus-visible:relative focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-border-focus-ring hover:bg-background-primary-hover active:bg-background-primary-active disabled:cursor-not-allowed disabled:bg-background-primary-disabled disabled:text-text-tertiary h-[34px] px-3 text-body-medium" data-mode="project" aria-controls="sample-project"><span>Project</span></button></div></div>
+            <div class="preview-body">
+              <h2>Handoff preview</h2>
+              <section class="sample" id="sample-session" aria-label="Session"><h3 class="fallback-label">Session</h3><dl><div><dt>Goal</dt><dd>Finish the CSV export feature.</dd></div><div><dt>Verified state</dt><dd>Export works; timezone regression still needs a test.</dd></div><div><dt>Read first</dt><dd>Project rules, export module, current diff.</dd></div><div><dt>Next action</dt><dd>Add the timezone regression test, then run the export tests.</dd></div><div><dt>Boundary</dt><dd>Implementation only. Deployment needs approval.</dd></div></dl></section>
+              <section class="sample" id="sample-project" aria-label="Project"><h3 class="fallback-label">Project</h3><dl><div><dt>Project</dt><dd>A CSV export service, including API and background worker.</dd></div><div><dt>Map &amp; dependencies</dt><dd>Entry points, module roles, runtime, data, and services.</dd></div><div><dt>Current capabilities</dt><dd>Working paths, verified versions, gaps, and unfinished work.</dd></div><div><dt>Operate &amp; maintain</dt><dd>Build, tests, CI, logs, deployment and recovery references.</dd></div><div><dt>Take over</dt><dd>Access requirements, priority backlog, first maintenance action.</dd></div></dl></section>
+            </div>
+            <p class="preview-note">Illustrative example; repository and version are specified in a real handoff.</p>
+          </aside>
         </div>
       </section>
-      <section class="bridge">
-        <div class="wrap">
-          <h2>The useful part of a conversation should survive the conversation.</h2>
-          <p>A summary tells you what happened. A handoff also tells the next person where to begin, what was verified, and what is still missing.</p>
-          <div class="features"><article><h3>Keep the decisions</h3><p>Carry forward the chosen direction, corrections, and authorization scope.</p></article><article><h3>Ground the state</h3><p>Separate completed work from plans, old test results, and assumptions.</p></article><article><h3>Make the next step executable</h3><p>Name the files, commands, inputs, and success condition needed to continue.</p></article></div>
-        </div>
-      </section>
-      <section class="wrap scopes">
-        <h2>Choose the scope. Then the recipient.</h2>
-        <p>A new teammate may need one task or the whole project. The handoff scope and the way you share it are independent.</p>
-        <div class="scope-table">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Scope</th>
-                <th scope="col">Same machine</th>
-                <th scope="col">GitHub sharing</th>
-              </tr>
-            </thead>
+      <div class="wrap content">
+        <section class="features" aria-label="The useful part of a conversation should survive the conversation."><article><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon "><path d="M7.10508 15.2101C8.21506 15.6501 9 16.7334 9 18C9 19.6569 7.65685 21 6 21C4.34315 21 3 19.6569 3 18C3 16.6938 3.83481 15.5825 5 15.1707V8.82929C3.83481 8.41746 3 7.30622 3 6C3 4.34315 4.34315 3 6 3C7.65685 3 9 4.34315 9 6C9 7.30622 8.16519 8.41746 7 8.82929V11.9996C7.83566 11.3719 8.87439 11 10 11H14C15.3835 11 16.5482 10.0635 16.8949 8.78991C15.7849 8.34988 15 7.26661 15 6C15 4.34315 16.3431 3 18 3C19.6569 3 21 4.34315 21 6C21 7.3332 20.1303 8.46329 18.9274 8.85392C18.5222 11.2085 16.4703 13 14 13H10C8.61653 13 7.45179 13.9365 7.10508 15.2101ZM6 17C5.44772 17 5 17.4477 5 18C5 18.5523 5.44772 19 6 19C6.55228 19 7 18.5523 7 18C7 17.4477 6.55228 17 6 17ZM6 5C5.44772 5 5 5.44772 5 6C5 6.55228 5.44772 7 6 7C6.55228 7 7 6.55228 7 6C7 5.44772 6.55228 5 6 5ZM18 5C17.4477 5 17 5.44772 17 6C17 6.55228 17.4477 7 18 7C18.5523 7 19 6.55228 19 6C19 5.44772 18.5523 5 18 5Z"></path></svg><h3>Keep the decisions</h3><p>Carry forward the chosen direction, corrections, and authorization scope.</p></article><article><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon "><path d="M4 12C4 7.58172 7.58172 4 12 4C16.4183 4 20 7.58172 20 12C20 16.4183 16.4183 20 12 20C7.58172 20 4 16.4183 4 12ZM12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2ZM17.4571 9.45711L16.0429 8.04289L11 13.0858L8.20711 10.2929L6.79289 11.7071L11 15.9142L17.4571 9.45711Z"></path></svg><h3>Ground the state</h3><p>Separate completed work from plans, old test results, and assumptions.</p></article><article><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon "><path d="M12 11V8L16 12L12 16V13H8V11H12ZM12 2C17.52 2 22 6.48 22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2ZM12 20C16.42 20 20 16.42 20 12C20 7.58 16.42 4 12 4C7.58 4 4 7.58 4 12C4 16.42 7.58 20 12 20Z"></path></svg><h3>Make the next step executable</h3><p>Name the files, commands, inputs, and success condition needed to continue.</p></article></section>
+        <section id="install" class="section install">
+          <div class="section-head"><h2>Install the skill</h2><p>Run the command, choose your agent, and ask for a handoff. The CLI installs to the current project by default; add -g for a global installation.</p></div>
+          <div class="command-card">
+            <div class="command-bar"><span class="file-name"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon "><path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3431 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z"></path></svg> Shell</span><button type="button" class="inline-flex items-center justify-center gap-0.5 whitespace-nowrap overflow-hidden font-sans select-none cursor-pointer button-press-motion outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-border-focus-ring disabled:cursor-not-allowed aria-disabled:cursor-not-allowed h-8 rounded-lg px-2 py-1.5 text-body-medium bg-background-primary-default text-text-primary border border-border-button-default shadow-xs hover:bg-background-primary-hover hover:border-border-button-hover active:bg-background-primary-active active:border-border-button-active disabled:bg-background-primary-disabled disabled:border-border-button-default disabled:text-text-tertiary disabled:shadow-none aria-disabled:bg-background-primary-disabled aria-disabled:border-border-button-default aria-disabled:text-text-tertiary aria-disabled:shadow-none" data-copy="install-command"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon size-[18px] shrink-0"><path d="M6.9998 6V3C6.9998 2.44772 7.44752 2 7.9998 2H19.9998C20.5521 2 20.9998 2.44772 20.9998 3V17C20.9998 17.5523 20.5521 18 19.9998 18H16.9998V20.9991C16.9998 21.5519 16.5499 22 15.993 22H4.00666C3.45059 22 3 21.5554 3 20.9991L3.0026 7.00087C3.0027 6.44811 3.45264 6 4.00942 6H6.9998ZM5.00242 8L5.00019 20H14.9998V8H5.00242ZM8.9998 6H16.9998V16H18.9998V4H8.9998V6Z"></path></svg><span class="inline-flex items-center justify-center px-0.5 shrink-0">Copy</span></button></div>
+            <pre><code id="install-command">npx skills add xiaofengShi/handoff-skill --skill session-handoff</code></pre>
+            <p>Requires Node.js 22.20+. Prefer no Node dependency? Clone the repository and use the Python installer. <a href="https://github.com/xiaofengShi/handoff-skill#manual-codex-installation">README ↗</a></p>
+          </div>
+        </section>
+        <section class="section" id="prompts">
+          <h2>Choose a handoff prompt</h2>
+          <div class="prompts"><article class="prompt-box"><div class="prompt-top"><h3>New session</h3><button type="button" class="inline-flex items-center justify-center gap-0.5 whitespace-nowrap overflow-hidden font-sans select-none cursor-pointer button-press-motion outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-border-focus-ring disabled:cursor-not-allowed aria-disabled:cursor-not-allowed h-8 rounded-lg px-2 py-1.5 text-body-medium bg-background-primary-default text-text-primary border border-border-button-default shadow-xs hover:bg-background-primary-hover hover:border-border-button-hover active:bg-background-primary-active active:border-border-button-active disabled:bg-background-primary-disabled disabled:border-border-button-default disabled:text-text-tertiary disabled:shadow-none aria-disabled:bg-background-primary-disabled aria-disabled:border-border-button-default aria-disabled:text-text-tertiary aria-disabled:shadow-none" data-copy="prompt-local"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon size-[18px] shrink-0"><path d="M6.9998 6V3C6.9998 2.44772 7.44752 2 7.9998 2H19.9998C20.5521 2 20.9998 2.44772 20.9998 3V17C20.9998 17.5523 20.5521 18 19.9998 18H16.9998V20.9991C16.9998 21.5519 16.5499 22 15.993 22H4.00666C3.45059 22 3 21.5554 3 20.9991L3.0026 7.00087C3.0027 6.44811 3.45264 6 4.00942 6H6.9998ZM5.00242 8L5.00019 20H14.9998V8H5.00242ZM8.9998 6H16.9998V16H18.9998V4H8.9998V6Z"></path></svg><span class="inline-flex items-center justify-center px-0.5 shrink-0">Copy</span></button></div><pre id="prompt-local">Use $session-handoff to prepare a self-contained continuation prompt for a fresh conversation. Preserve decisions, verified state, authorization scope, and the next action.</pre></article><article class="prompt-box"><div class="prompt-top"><h3>New teammate</h3><button type="button" class="inline-flex items-center justify-center gap-0.5 whitespace-nowrap overflow-hidden font-sans select-none cursor-pointer button-press-motion outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-border-focus-ring disabled:cursor-not-allowed aria-disabled:cursor-not-allowed h-8 rounded-lg px-2 py-1.5 text-body-medium bg-background-primary-default text-text-primary border border-border-button-default shadow-xs hover:bg-background-primary-hover hover:border-border-button-hover active:bg-background-primary-active active:border-border-button-active disabled:bg-background-primary-disabled disabled:border-border-button-default disabled:text-text-tertiary disabled:shadow-none aria-disabled:bg-background-primary-disabled aria-disabled:border-border-button-default aria-disabled:text-text-tertiary aria-disabled:shadow-none" data-copy="prompt-share"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon size-[18px] shrink-0"><path d="M6.9998 6V3C6.9998 2.44772 7.44752 2 7.9998 2H19.9998C20.5521 2 20.9998 2.44772 20.9998 3V17C20.9998 17.5523 20.5521 18 19.9998 18H16.9998V20.9991C16.9998 21.5519 16.5499 22 15.993 22H4.00666C3.45059 22 3 21.5554 3 20.9991L3.0026 7.00087C3.0027 6.44811 3.45264 6 4.00942 6H6.9998ZM5.00242 8L5.00019 20H14.9998V8H5.00242ZM8.9998 6H16.9998V16H18.9998V4H8.9998V6Z"></path></svg><span class="inline-flex items-center justify-center px-0.5 shrink-0">Copy</span></button></div><pre id="prompt-share">Use $session-handoff to prepare a handoff for a teammate who cannot access my machine or chat history. Use accessible GitHub files at a fixed commit; include setup, run, and verification commands. Identify any missing dependency.</pre></article><article class="prompt-box"><div class="prompt-top"><h3>Project</h3><button type="button" class="inline-flex items-center justify-center gap-0.5 whitespace-nowrap overflow-hidden font-sans select-none cursor-pointer button-press-motion outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-border-focus-ring disabled:cursor-not-allowed aria-disabled:cursor-not-allowed h-8 rounded-lg px-2 py-1.5 text-body-medium bg-background-primary-default text-text-primary border border-border-button-default shadow-xs hover:bg-background-primary-hover hover:border-border-button-hover active:bg-background-primary-active active:border-border-button-active disabled:bg-background-primary-disabled disabled:border-border-button-default disabled:text-text-tertiary disabled:shadow-none aria-disabled:bg-background-primary-disabled aria-disabled:border-border-button-default aria-disabled:text-text-tertiary aria-disabled:shadow-none" data-copy="prompt-project"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon size-[18px] shrink-0"><path d="M6.9998 6V3C6.9998 2.44772 7.44752 2 7.9998 2H19.9998C20.5521 2 20.9998 2.44772 20.9998 3V17C20.9998 17.5523 20.5521 18 19.9998 18H16.9998V20.9991C16.9998 21.5519 16.5499 22 15.993 22H4.00666C3.45059 22 3 21.5554 3 20.9991L3.0026 7.00087C3.0027 6.44811 3.45264 6 4.00942 6H6.9998ZM5.00242 8L5.00019 20H14.9998V8H5.00242ZM8.9998 6H16.9998V16H18.9998V4H8.9998V6Z"></path></svg><span class="inline-flex items-center justify-center px-0.5 shrink-0">Copy</span></button></div><pre id="prompt-project">Use $session-handoff to hand over this entire project to a new maintainer via GitHub. Cover goals, architecture, dependencies, current capabilities and evidence, operations, backlog, and the first maintenance action. Use accessible sources at fixed revisions; identify missing inputs or permissions.</pre></article></div>
+        </section>
+        <section class="section" id="scopes">
+          <div class="section-head"><h2>Choose the scope. Then the recipient.</h2><p>A new teammate may need one task or the whole project. The handoff scope and the way you share it are independent.</p></div>
+          <table class="scope-table">
+            <thead><tr><th scope="col">Scope</th><th scope="col">Same machine</th><th scope="col">GitHub sharing</th></tr></thead>
             <tbody>
-              <tr>
-                <th scope="row">Session</th>
-                <td>Current task, decisions, relevant changes, next action.</td>
-                <td>Current task at an accessible revision, with inputs and execution steps.</td>
-              </tr>
-              <tr>
-                <th scope="row">Project</th>
-                <td>Project goals, structure, dependencies, current capabilities, operations, and backlog.</td>
-                <td>A whole-project guide with accessible sources, fixed versions, setup, verification, and maintenance.</td>
-              </tr>
+              <tr><th scope="row">Session</th><td>Current task, decisions, relevant changes, next action.</td><td>Current task at an accessible revision, with inputs and execution steps.</td></tr>
+              <tr><th scope="row">Project</th><td>Project goals, structure, dependencies, current capabilities, operations, and backlog.</td><td>A whole-project guide with accessible sources, fixed versions, setup, verification, and maintenance.</td></tr>
             </tbody>
           </table>
-        </div>
-        <p>Session is the default for “handoff this conversation.” Ask for a “project handoff” or “hand over the whole project” to include overall structure and maintenance.</p>
-        <p>Handoff text follows the language of your current request, unless you explicitly request another language. Commands, identifiers, paths, and original logs stay accurate.</p>
-      </section>
-      <section class="wrap modes">
-        <h2>Two ways to pass the work on.</h2>
-        <div class="mode-columns">
-          <article>
-            <div class="mode-symbol" aria-hidden="true">↻</div>
-            <h3>Continue on your machine</h3>
-            <p>Move to a fresh conversation with the current workspace, relevant files, and the first action ready to go.</p>
-          </article>
-          <article>
-            <div class="mode-symbol" aria-hidden="true">⇄</div>
-            <h3>Give someone else a starting point</h3>
-            <p>Use accessible GitHub files and a fixed commit. Document setup, permissions, commands, and any dependency that still blocks execution.</p>
-          </article>
-        </div>
-      </section>
-      <section class="installation" id="install">
-        <div class="wrap">
-          <div class="install-heading">
-            <h2>Start with one skill.</h2>
-            <p>Run the command, choose your agent, and ask for a handoff. The CLI installs to the current project by default; add -g for a global installation.</p>
+          <p class="scope-note">Session is the default for “handoff this conversation.” Ask for a “project handoff” or “hand over the whole project” to include overall structure and maintenance.</p>
+        </section>
+        <section class="section delivery">
+          <div class="section-head"><h2>A handoff you can read on its own.</h2><p>Both Session and Project handoffs default to a standalone HTML file, with the same Markdown audit source. The essential context, evidence, commands, and explanations stay in the document—even offline and without JavaScript.</p><p>An explicit request for plain text, Markdown only, another format, or no saved files takes priority.</p></div>
+          <div class="resource-list">
+            <a href="examples/project-handoff.html"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon "><path d="M20 22H4C3.44772 22 3 21.5523 3 21V3C3 2.44772 3.44772 2 4 2H20C20.5523 2 21 2.44772 21 3V21C21 21.5523 20.5523 22 20 22ZM19 20V4H5V20H19ZM8 7H16V9H8V7ZM8 11H16V13H8V11ZM8 15H13V17H8V15Z"></path></svg> <span>Open the standalone project handoff</span><b aria-hidden="true">↗</b></a>
+            <a href="examples/project-handoff.md"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon "><path d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3ZM4 5V19H20V5H4ZM7 15.5H5V8.5H7L9 10.5L11 8.5H13V15.5H11V11.5L9 13.5L7 11.5V15.5ZM18 12.5H20L17 15.5L14 12.5H16V8.5H18V12.5Z"></path></svg> <span>Markdown audit source</span><b aria-hidden="true">↗</b></a>
+            <a href="https://github.com/xiaofengShi/handoff-skill/blob/main/examples/shared-handoff.md"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" aria-hidden="true" class="remixicon "><path d="M12.001 2C6.47598 2 2.00098 6.475 2.00098 12C2.00098 16.425 4.86348 20.1625 8.83848 21.4875C9.33848 21.575 9.52598 21.275 9.52598 21.0125C9.52598 20.775 9.51348 19.9875 9.51348 19.15C7.00098 19.6125 6.35098 18.5375 6.15098 17.975C6.03848 17.6875 5.55098 16.8 5.12598 16.5625C4.77598 16.375 4.27598 15.9125 5.11348 15.9C5.90098 15.8875 6.46348 16.625 6.65098 16.925C7.55098 18.4375 8.98848 18.0125 9.56348 17.75C9.65098 17.1 9.91348 16.6625 10.201 16.4125C7.97598 16.1625 5.65098 15.3 5.65098 11.475C5.65098 10.3875 6.03848 9.4875 6.67598 8.7875C6.57598 8.5375 6.22598 7.5125 6.77598 6.1375C6.77598 6.1375 7.61348 5.875 9.52598 7.1625C10.326 6.9375 11.176 6.825 12.026 6.825C12.876 6.825 13.726 6.9375 14.526 7.1625C16.4385 5.8625 17.276 6.1375 17.276 6.1375C17.826 7.5125 17.476 8.5375 17.376 8.7875C18.0135 9.4875 18.401 10.375 18.401 11.475C18.401 15.3125 16.0635 16.1625 13.8385 16.4125C14.201 16.725 14.5135 17.325 14.5135 18.2625C14.5135 19.6 14.501 20.675 14.501 21.0125C14.501 21.275 14.6885 21.5875 15.1885 21.4875C19.259 20.1133 21.9999 16.2963 22.001 12C22.001 6.475 17.526 2 12.001 2Z"></path></svg> <span>Read a complete, runnable handoff example</span><b aria-hidden="true">↗</b></a>
           </div>
-          <div class="command">
-            <code id="install-command">npx skills add xiaofengShi/handoff-skill --skill session-handoff</code
-            ><button type="button" data-copy="install-command">Copy</button>
-          </div>
-          <p class="install-note">
-            Requires Node.js 22.20+. Prefer no Node dependency? Clone the repository and use the Python installer. <a href="https://github.com/xiaofengShi/handoff-skill#manual-codex-installation">README</a>
-          </p>
-          <section class="delivery">
-            <h3>A handoff you can read on its own.</h3>
-            <p>Both Session and Project handoffs default to a standalone HTML file, with the same Markdown audit source. The essential context, evidence, commands, and explanations stay in the document—even offline and without JavaScript.</p>
-            <p>Include embedded diagrams or screenshots when they help someone understand the structure, workflow, or current state. Each visual needs a caption and a text alternative. Source code and large inputs remain available through the documented GitHub access requirements.</p>
-            <p>An explicit request for plain text, Markdown only, another format, or no saved files takes priority.</p>
-          </section>
-          <h3 class="prompt-heading">Ask for a task handoff or a project handover.</h3>
-          <div class="prompts"><article class="prompt-box"><div class="prompt-top"><span>New session</span><button type="button" data-copy="prompt-local">Copy</button></div><pre id="prompt-local">Use $session-handoff to prepare a self-contained continuation prompt for a fresh conversation. Preserve decisions, verified state, authorization scope, and the next action.</pre></article><article class="prompt-box"><div class="prompt-top"><span>New teammate</span><button type="button" data-copy="prompt-share">Copy</button></div><pre id="prompt-share">Use $session-handoff to prepare a handoff for a teammate who cannot access my machine or chat history. Use accessible GitHub files at a fixed commit; include setup, run, and verification commands. Identify any missing dependency.</pre></article><article class="prompt-box"><div class="prompt-top"><span>Project</span><button type="button" data-copy="prompt-project">Copy</button></div><pre id="prompt-project">Use $session-handoff to hand over this entire project to a new maintainer via GitHub. Cover goals, architecture, dependencies, current capabilities and evidence, operations, backlog, and the first maintenance action. Use accessible sources at fixed revisions; identify missing inputs or permissions.</pre></article></div>
-          <a
-            class="example-link"
-            href="https://github.com/xiaofengShi/handoff-skill/blob/main/examples/shared-handoff.md"
-            >Read a complete, runnable handoff example <span aria-hidden="true">↗</span></a
-          >
-          <p>
-            <a class="example-link" href="https://xiaofengshi.github.io/handoff-skill/examples/project-handoff.html"
-              >Open the standalone project handoff <span aria-hidden="true">↗</span></a
-            >
-          </p>
-        </div>
-      </section>
-
-      <section class="wrap faq">
-        <h2>A few things to know.</h2>
-        <details><summary>Can I read the handoff offline?</summary><p>Yes. The default HTML includes essential prose, inline styles, and embedded visuals without requiring JavaScript or a network connection. Fetching project code or private inputs can still require the access described in the document.</p></details><details><summary>Does it follow my language?</summary><p>Yes. Handoff prose follows your current request’s language, or your explicit output-language instruction. Commands, paths, identifiers, and source logs are preserved. This also applies when editing handoff text.</p></details><details><summary>Does the recipient need this skill?</summary><p>No. A shared handoff should contain the instructions and accessible source references needed to continue.</p></details><details><summary>Will it publish my work?</summary><p>The handoff workflow requires explicit authorization before publishing, pushing, or changing access. Installing it does not grant that authorization.</p></details><details><summary>What if the project needs private data?</summary><p>The handoff should identify the access requirement or missing dependency. It should never embed credentials or claim a project is runnable while required inputs are unavailable.</p></details><details><summary>Which agents can use it?</summary><p>The package includes Codex metadata and standard SKILL.md instructions. The Skills CLI can install it to supported agents; behavior varies by host. The core instructions are in Chinese and request output in the user’s language.</p></details>
-      </section>
-    </main>
-    <footer class="wrap">
-      <a class="brand" href="./">Handoff Skill</a>
-      <p>Built for continuity. Shared under MIT.</p>
-      <div>
-        <a href="https://github.com/xiaofengShi/handoff-skill">GitHub</a
-        ><a href="https://github.com/xiaofengShi/handoff-skill/releases/tag/v0.3.0">v0.3.0</a
-        ><a href="https://github.com/xiaofengShi/handoff-skill/blob/main/LICENSE">MIT</a>
+        </section>
+        <section class="section faq"><h2>Common questions</h2><div><details><summary>Can I read the handoff offline?</summary><p>Yes. The default HTML includes essential prose, inline styles, and embedded visuals without requiring JavaScript or a network connection. Fetching project code or private inputs can still require the access described in the document.</p></details><details><summary>Does it follow my language?</summary><p>Yes. Handoff prose follows your current request’s language, or your explicit output-language instruction. Commands, paths, identifiers, and source logs are preserved. This also applies when editing handoff text.</p></details><details><summary>Does the recipient need this skill?</summary><p>No. A shared handoff should contain the instructions and accessible source references needed to continue.</p></details><details><summary>Will it publish my work?</summary><p>The handoff workflow requires explicit authorization before publishing, pushing, or changing access. Installing it does not grant that authorization.</p></details><details><summary>What if the project needs private data?</summary><p>The handoff should identify the access requirement or missing dependency. It should never embed credentials or claim a project is runnable while required inputs are unavailable.</p></details><details><summary>Which agents can use it?</summary><p>The package includes Codex metadata and standard SKILL.md instructions. The Skills CLI can install it to supported agents; behavior varies by host. The core instructions are in Chinese and request output in the user’s language.</p></details></div></section>
       </div>
-    </footer>
-    <p class="sr-only" role="status" aria-live="polite" id="copy-status"></p>
+    </main>
+    <footer class="wrap"><a class="brand" href="./">Handoff Skill</a><div><a href="https://github.com/xiaofengShi/handoff-skill">GitHub</a><a href="https://github.com/xiaofengShi/handoff-skill/releases/tag/v0.3.0">v0.3.0</a><a href="https://github.com/xiaofengShi/handoff-skill/blob/main/LICENSE">MIT</a></div></footer>
+    <p role="status" id="copy-status" aria-live="polite"></p>
   </body>
 </html>
