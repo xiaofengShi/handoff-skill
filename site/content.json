@@ -114,7 +114,10 @@
       "navigation": "Main navigation",
       "nav_scopes": "Handoff scopes",
       "nav_install": "Install the skill",
-      "hero_intro": "Give the next agent the decisions, evidence, and first action it needs. Resume in a fresh conversation or hand the whole project to a teammate."
+      "hero_intro": "Give the next agent the decisions, evidence, and first action it needs. Resume in a fresh conversation or hand the whole project to a teammate.",
+      "author_heading": "Author & related work",
+      "author_text": "Maintained by [Xiaofeng Shi](https://xiaofengshi.com/) (Beijing Academy of Artificial Intelligence, BAAI). More research papers, datasets, and agent skills: [Research Index](https://xiaofengshi.com/research/) · [GitHub](https://github.com/xiaofengShi) · [Hugging Face](https://huggingface.co/XiaofengAlg) · [Google Scholar](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en)",
+      "author_link_label": "Xiaofeng Shi"
     },
     "zh": {
       "lang": "zh-CN",
@@ -221,7 +224,10 @@
       "navigation": "主导航",
       "nav_scopes": "交接范围",
       "nav_install": "安装 Skill",
-      "hero_intro": "把已经做出的决定、验证过的结果和下一步交给接手的人。你可以换个会话继续当前任务，也可以把整个项目交给新维护者。"
+      "hero_intro": "把已经做出的决定、验证过的结果和下一步交给接手的人。你可以换个会话继续当前任务，也可以把整个项目交给新维护者。",
+      "author_heading": "作者与相关研究",
+      "author_text": "由[史晓峰（Xiaofeng Shi）](https://xiaofengshi.com/)（北京智源人工智能研究院，BAAI）维护。更多论文、开放数据与科研智能体工具：[科研主页](https://xiaofengshi.com/research/) · [GitHub](https://github.com/xiaofengShi) · [Hugging Face](https://huggingface.co/XiaofengAlg) · [Google Scholar](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en)",
+      "author_link_label": "史晓峰主页"
     }
   }
 }

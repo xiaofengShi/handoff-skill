@@ -125,3 +125,7 @@ git diff --check
 行为检查场景与贡献要求见 CONTRIBUTING.md。Skill 和安装器采用 MIT 许可。它提供供 Agent 遵循的工作流，不会自行运行任意项目。
 
 [CONTRIBUTING.md](CONTRIBUTING.md) · [LICENSE](LICENSE)
+
+## 作者与相关研究
+
+由[史晓峰（Xiaofeng Shi）](https://xiaofengshi.com/)（北京智源人工智能研究院，BAAI）维护。更多论文、开放数据与科研智能体工具：[科研主页](https://xiaofengshi.com/research/) · [GitHub](https://github.com/xiaofengShi) · [Hugging Face](https://huggingface.co/XiaofengAlg) · [Google Scholar](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en)

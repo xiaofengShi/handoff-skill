@@ -125,3 +125,7 @@ For local preview, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory
 See CONTRIBUTING.md for behavioral scenarios and contribution requirements. The skill and installer are MIT licensed. This is a workflow for an agent to follow; it does not run arbitrary projects by itself.
 
 [CONTRIBUTING.md](CONTRIBUTING.md) · [LICENSE](LICENSE)
+
+## Author & related work
+
+Maintained by [Xiaofeng Shi](https://xiaofengshi.com/) (Beijing Academy of Artificial Intelligence, BAAI). More research papers, datasets, and agent skills: [Research Index](https://xiaofengshi.com/research/) · [GitHub](https://github.com/xiaofengShi) · [Hugging Face](https://huggingface.co/XiaofengAlg) · [Google Scholar](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en)
